@@ -1,7 +1,7 @@
 # Daily Hisab – Income, Expense & Debt Ledger
 **દૈનિક આવક-જાવક, ઘર વપરાશ અને વ્યક્તિગત લેવડ-દેવડ હિસાબ બુક**
 
-A fast, mobile-first, offline-capable personal finance and household ledger web application built in Gujarati by **Maa Shakti App Studio**.
+A fast, mobile-first, offline-capable personal finance and household ledger web application built in Gujarati by **Maa Shakti App Studio**.Vansoli,Gujarat(Bharat )
 
 ---
 
