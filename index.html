@@ -1106,6 +1106,7 @@
             background: #f4f7f2;
         }
     </style>
+    <link rel="manifest" href="manifest.json">
 </head>
 <body>
 
@@ -3982,6 +3983,13 @@
                 initApp();
             }
         })();
+    </script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('./sw.js').catch(function() {});
+        });
+      }
     </script>
 </body>
 </html>
