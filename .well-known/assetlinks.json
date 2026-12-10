@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.daily_hisab_income_expense_debt_led.twa",
+        "sha256_cert_fingerprints": ["14:C7:09:58:3A:9C:BD:96:95:65:EB:05:DE:C8:5F:60:F0:95:42:49:56:BB:55:C7:7D:CE:3A:78:62:D7:26:29"]
+      }
+    }]
